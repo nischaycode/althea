@@ -1,0 +1,5 @@
+flask
+Flask-SQLAlchemy
+flask-login
+requests
+git+https://git-scm.com/git
